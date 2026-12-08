@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static site starter page">
+  <title>My Static Site</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { --bg:#f7f8fa; --card:#fff; --text:#1c2230; --muted:#5d6678; --accent:#2f5bea; --border:#e3e6ec; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#10131a; --card:#181c26; --text:#e8ebf2; --muted:#9aa3b5; --accent:#7d9bff; --border:#2a3040; }
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
+    header, main, footer { width:100%; max-width:960px; margin:0 auto; padding:24px; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:20px; }
+    nav a:hover { color:var(--accent); }
+    main { flex:1; }
+    .hero { text-align:center; padding:64px 0; }
+    h1 { font-size:clamp(2rem, 6vw, 3rem); line-height:1.2; margin-bottom:16px; }
+    .hero p { color:var(--muted); max-width:540px; margin:0 auto 28px; }
+    .btn { display:inline-block; background:var(--accent); color:var(--bg); padding:12px 28px; border-radius:8px; text-decoration:none; font-weight:600; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; }
+    .card p { color:var(--muted); }
+    footer { text-align:center; color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>My Static Site</strong>
+    <nav><a href="#features">Features</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your site is live</h1>
+      <p>Replace this text with a short description of your project.</p>
+      <a class="btn" href="#features">Get started</a>
+    </section>
+
+    <section class="grid" id="features">
+      <article class="card"><h2>Fast</h2><p>One file, no build step, no external dependencies.</p></article>
+      <article class="card"><h2>Responsive</h2><p>Adapts to phones, tablets and desktops.</p></article>
+      <article class="card"><h2>Dark mode</h2><p>Follows the visitor's system preference.</p></article>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Contact: hello@example.com</p>
+    <p>&copy; <span id="year">2026</span> My Static Site</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
